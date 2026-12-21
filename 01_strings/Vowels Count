@@ -1,0 +1,10 @@
+def vowels_count(Text):
+    vowels = "aeiouAEIOU"
+    count = 0
+    for char in Text:
+        if char in vowels:
+            count = count + 1
+    return count
+
+Text = input("Enter the Text: ")
+print("The no. of vowels is", vowels_count(Text))
