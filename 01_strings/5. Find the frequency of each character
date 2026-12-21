@@ -1,0 +1,12 @@
+def char_frequency(Text):
+    freq = {}
+    for char in Text:
+        if char in freq:
+            freq[char] += 1
+        else:
+            freq[char] = 1
+    return freq        
+
+Text = input("Enter the Text: ")
+Frequency_List = char_frequency(Text)
+print(Frequency_List)
