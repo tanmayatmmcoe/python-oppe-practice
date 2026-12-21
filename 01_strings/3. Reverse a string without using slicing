@@ -1,0 +1,8 @@
+def reversed_string(Text):
+    reversed_str = ""
+    for char in Text:
+        reversed_str = char + reversed_str
+    return reversed_str
+
+Text = input("Enter the Text: ")
+print(f'The reversed String is "{reversed_string(Text.lower())}"')
