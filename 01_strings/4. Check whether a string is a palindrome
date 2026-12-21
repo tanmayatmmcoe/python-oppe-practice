@@ -1,0 +1,11 @@
+def reversed_string(Text):
+    rev = ""
+    for char in Text:
+        rev = char + rev
+    return rev
+
+Text = input("Enter the Text: ")
+if reversed_string(Text) == Text:
+    print("The String is a Palindrome")
+else:
+    print("The String is not a Palindrome")
