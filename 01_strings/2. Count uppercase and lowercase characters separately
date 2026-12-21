@@ -1,0 +1,14 @@
+def lower_upper_case_count(Text):
+    upper = 0
+    lower = 0
+    for char in Text:
+        if char.isupper():
+            upper +=1
+        elif char.islower():
+            lower +=1
+    return upper, lower
+
+Text = input("Enter the Text: ")
+u, l = lower_upper_case_count(Text)
+print("Uppercase in the Text is", u)
+print("Lowercase in the Text is", l)
